@@ -1,9 +1,16 @@
 {
-  "version": "0.5.7",
-  "notes": "Darmowe gry bez manifestów, DLC do darmowych gier, naprawione loga, lepsze motywy i wybór czcionki",
-  "notes_en": "Free games without manifests, DLC for free games, fixed logos, better themes and a font picker",
-  "url": "https://github.com/Palskilen/G4F-repository/raw/main/wersje/0.5.7/G4F-0.5.7.zip",
+  "version": "0.6.0",
+  "notes": "Konto G4F, wybór wersji gier, nowa lista biblioteki i naprawa błędów Steama",
+  "notes_en": "G4F account, game version picker, new library list and Steam error fix",
+  "url": "https://github.com/Palskilen/G4F-repository/raw/main/wersje/0.6.0/G4F-0.6.0.zip",
   "versions": [
+    {
+      "version": "0.6.0",
+      "date": "2026-12-05",
+      "notes": "Konto G4F, wybór wersji gier, nowa lista biblioteki i naprawa błędów Steama",
+      "notes_en": "G4F account, game version picker, new library list and Steam error fix",
+      "url": "https://github.com/Palskilen/G4F-repository/raw/main/wersje/0.6.0/G4F-0.6.0.zip"
+    },
     {
       "version": "0.5.7",
       "date": "2026-11-18",

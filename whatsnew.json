@@ -1,6 +1,55 @@
 {
   "releases": [
     {
+      "version": "0.6.0",
+      "date": "2026-12-05",
+      "title": "Konto G4F, wybór wersji gier, nowa lista biblioteki i naprawa błędów Steama",
+      "title_en": "G4F account, game version picker, new library list and Steam error fix",
+      "intro": [
+        "Od tej wersji do G4F logujesz się Discordem albo Google. Poza tym wybierzesz starszą wersję gry, biblioteka ma nowy, czytelniejszy układ, a w Naprawie jest przycisk na częsty błąd Steama. G4F dalej jest darmowe."
+      ],
+      "intro_en": [
+        "From this version you sign in to G4F with Discord or Google. You can also pick an older game version, the library has a new, clearer layout, and the Repair tab has a button for a common Steam error. G4F is still free."
+      ],
+      "sections": [
+        {
+          "icon": "star",
+          "title": "Konto G4F",
+          "text": "Przy pierwszym uruchomieniu logujesz się w przeglądarce przez Discorda albo Google i ustawiasz nick. Potem apka pamięta Cię sama. W menu profilu (prawy górny róg) dołączysz drugie konto, żeby nie stracić dostępu, gdy jedno przepadnie, i otworzysz stronę swojego konta. Zapisujemy: nazwę i avatar, e-mail Google, identyfikator konta, nick, skrót sprzętu (HWID), adres IP i daty logowania.",
+          "title_en": "G4F account",
+          "text_en": "On first launch you sign in with Discord or Google in your browser and set a nickname. After that the app remembers you. In the profile menu (top right) you can add a second account, so you keep access if one is lost, and open your account page. We store: name and avatar, Google e-mail, account ID, nickname, a hardware hash (HWID), IP address and sign-in dates."
+        },
+        {
+          "icon": "refresh",
+          "title": "Wybór wersji gry",
+          "text": "Nowy przycisk obok GRAJ pokazuje historię wersji gry ze SteamDB. Po wybraniu wersji klikasz „Zaktualizuj w Steamie”, a do najnowszej wracasz jednym przyciskiem. Zmieniany jest główny pakiet plików gry, więc nie każda gra zadziała ze starszą wersją. Pełną historię SteamDB pokazuje po zalogowaniu.",
+          "title_en": "Game version picker",
+          "text_en": "A new button next to PLAY shows the game’s version history from SteamDB. After picking a version you click “Update in Steam”, and one button brings you back to the latest. Only the main game file package is changed, so not every game will work on an older version. SteamDB shows the full history after you sign in there."
+        },
+        {
+          "icon": "layout",
+          "title": "Nowa lista biblioteki",
+          "text": "Wyszukiwarka i sortowanie są w jednym rzędzie, filtry to przyciski z licznikami, a gry dzielą się na Zainstalowane, Do pobrania i Bez manifestów. Po starcie lista przewija się do ostatnio wybranej gry.",
+          "title_en": "New library list",
+          "text_en": "Search and sorting sit in one row, filters are chips with counters, and games are grouped into Installed, Ready to download and Without manifests. On start the list scrolls to your last selected game."
+        },
+        {
+          "icon": "tool",
+          "title": "Naprawa błędów Steama",
+          "text": "W zakładce Naprawa jest nowa sekcja „Błędy Steama” z naprawą błędu „Nieprawidłowa konfiguracja treści”. Akcje naprawy i instalacji pytają teraz o potwierdzenie.",
+          "title_en": "Steam error fixes",
+          "text_en": "The Repair tab has a new “Steam errors” section with a fix for “Invalid content configuration”. Repair and install actions now ask for confirmation."
+        },
+        {
+          "icon": "info",
+          "title": "Nazwy gier",
+          "text": "Gry, które po naprawie Steama pokazywały się jako „appid_” z numerem, dostają z powrotem swoje nazwy.",
+          "title_en": "Game names",
+          "text_en": "Games that showed up as “appid_” plus a number after a Steam repair get their names back."
+        }
+      ]
+    },
+    {
       "version": "0.5.7",
       "date": "2026-11-18",
       "title": "Darmowe gry bez manifestów, DLC do darmowych gier, naprawione loga, lepsze motywy i wybór czcionki",
