@@ -1,6 +1,41 @@
 {
   "releases": [
     {
+      "version": "0.6.1",
+      "date": "2026-12-06",
+      "title": "Nowy ekran startowy, szybsze blokady i Cofnij betę zamiast zmiany wersji",
+      "title_en": "New startup screen, faster blocks and Roll back beta instead of version switching",
+      "intro": [
+        "Mniejsza aktualizacja po 0.6.0: nowy ekran startowy, blokady działają szybciej i pokazują powód, a wybór dowolnej wersji apki zastąpiło „Cofnij betę”."
+      ],
+      "intro_en": [
+        "A smaller update after 0.6.0: a new startup screen, faster blocks that show the reason, and “Roll back beta” instead of choosing any app version."
+      ],
+      "sections": [
+        {
+          "icon": "star",
+          "title": "Nowy ekran startowy",
+          "text": "Zamiast kręcącego się kółka jest animacja włączania: neonowa linia otwiera się w pasmo światła, wyłania się logo i napis G4F, a ładowanie to przesuwający się pasek. Animacja trwa około 2 sekund i zawsze dokańcza się przed ekranem logowania lub wymagań.",
+          "title_en": "New startup screen",
+          "text_en": "Instead of a spinning ring there is a power-on animation: a neon line opens into a band of light, the logo and the G4F wordmark appear, and loading is a sliding bar. It lasts about 2 seconds and always finishes before the sign-in or requirements screen."
+        },
+        {
+          "icon": "info",
+          "title": "Blokady",
+          "text": "Zablokowane konto albo komputer przestaje działać najpóźniej po 15 minutach (wcześniej nawet po około 3 godzinach), a zablokowana osoba widzi datę i powód blokady.",
+          "title_en": "Blocks",
+          "text_en": "A blocked account or computer stops working within 15 minutes at most (before it could take about 3 hours), and the blocked person sees the date and the reason."
+        },
+        {
+          "icon": "refresh",
+          "title": "Cofnij betę zamiast zmiany wersji",
+          "text": "Z Ustawień zniknął wybór dowolnej wersji apki. Aktualizacje i instalator dają zawsze najnowszą wersję. Na wersji beta jest przycisk „Cofnij betę”, który instaluje najnowszą wersję zwykłą. Wybór wersji gry zostaje bez zmian.",
+          "title_en": "Roll back beta instead of version switching",
+          "text_en": "Choosing any app version is gone from Settings. Updates and the installer always give the latest version. On a beta there is a “Roll back beta” button that installs the latest regular version. The game version picker is unchanged."
+        }
+      ]
+    },
+    {
       "version": "0.6.0",
       "date": "2026-12-05",
       "title": "Konto G4F, wybór wersji gier, nowa lista biblioteki i naprawa błędów Steama",
